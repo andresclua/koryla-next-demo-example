@@ -15,7 +15,7 @@
 ```
 app/
 ├── components/
-│   └── VariantBadge.tsx          ← Modify: Astro-style top-left terracotta badge
+│   └── VariantBadge.tsx          ← Modify: Astro-style top-left periwinkle badge
 │   (DriverTour.tsx)               ← Delete entirely
 ├── hero/page.tsx                  ← Replace: "Ship faster with data" control
 ├── hero-b/page.tsx                ← Replace: "Build what users actually want" B
@@ -51,7 +51,7 @@ export default function VariantBadge({ label }: { label: string }) {
   return (
     <div style={{
       position: 'fixed', top: '16px', left: '16px', zIndex: 999,
-      background: '#C96A3F', color: '#fff', fontSize: '11px', fontWeight: 700,
+      background: '#7C89FF', color: '#fff', fontSize: '11px', fontWeight: 700,
       padding: '5px 12px', borderRadius: '999px', letterSpacing: '.5px',
       fontFamily: 'monospace',
     }}>
@@ -97,7 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="/pricing" style={{ textDecoration: 'none', color: '#6b7280' }}>Pricing</a>
             <a href="/hero" style={{ textDecoration: 'none', color: '#6b7280' }}>Hero</a>
             <a href="/demo-sdk" style={{ textDecoration: 'none', color: '#6b7280' }}>SDK</a>
-            <a href="/thank-you" style={{ background: '#C96A3F', color: '#fff', padding: '8px 18px', borderRadius: '8px', fontWeight: 600, textDecoration: 'none', fontSize: '13px' }}>Get started</a>
+            <a href="/thank-you" style={{ background: '#7C89FF', color: '#fff', padding: '8px 18px', borderRadius: '8px', fontWeight: 600, textDecoration: 'none', fontSize: '13px' }}>Get started</a>
           </div>
         </nav>
         {children}
@@ -176,7 +176,7 @@ export default function HeroPage() {
     <main style={{ maxWidth: '900px', margin: '0 auto', padding: '80px 40px', textAlign: 'center' }}>
       <VariantBadge label="control — /hero" />
 
-      <div style={{ display: 'inline-block', background: '#FEF0E8', color: '#C96A3F', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.3px' }}>
+      <div style={{ display: 'inline-block', background: '#E4E7FF', color: '#7C89FF', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.3px' }}>
         SERVER-SIDE A/B TESTING · NEXT.JS
       </div>
 
@@ -190,7 +190,7 @@ export default function HeroPage() {
       </p>
 
       <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-        <a href="/thank-you" style={{ background: '#C96A3F', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 600, fontSize: '15px', textDecoration: 'none' }}>Start for free</a>
+        <a href="/thank-you" style={{ background: '#7C89FF', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 600, fontSize: '15px', textDecoration: 'none' }}>Start for free</a>
         <a href="/pricing" style={{ background: '#f9fafb', color: '#374151', padding: '14px 32px', borderRadius: '12px', fontWeight: 600, fontSize: '15px', border: '1px solid #e5e7eb', textDecoration: 'none' }}>See pricing</a>
       </div>
 
@@ -205,7 +205,7 @@ export default function HeroPage() {
             </div>
           ))}
         </div>
-        <div style={{ height: '80px', background: 'linear-gradient(to right,#F0C9B0,#C96A3F,#F0C9B0)', borderRadius: '8px', opacity: .4 }} />
+        <div style={{ height: '80px', background: 'linear-gradient(to right,#B9C0FF,#7C89FF,#B9C0FF)', borderRadius: '8px', opacity: .4 }} />
       </div>
     </main>
   )
@@ -235,14 +235,14 @@ export default function HeroBPage() {
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '64px', alignItems: 'center' }}>
         <div>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#FEF0E8', color: '#C96A3F', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#E4E7FF', color: '#7C89FF', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px' }}>
             <span style={{ width: '6px', height: '6px', background: '#22c55e', borderRadius: '50%', display: 'inline-block' }} />
             TRUSTED BY 1,200 TEAMS · NO CREDIT CARD
           </div>
 
           <h1 style={{ fontSize: 'clamp(36px,4vw,56px)', fontWeight: 800, lineHeight: 1.1, letterSpacing: '-1.5px', marginBottom: '20px', color: '#0F2235' }}>
             Build what users<br />
-            <span style={{ color: '#C96A3F' }}>actually want.</span>
+            <span style={{ color: '#7C89FF' }}>actually want.</span>
           </h1>
 
           <p style={{ fontSize: '17px', color: '#4b5563', lineHeight: 1.65, marginBottom: '32px' }}>
@@ -312,7 +312,7 @@ const tiers = [
     cta: 'Get started free', href: '/thank-you', primary: false,
   },
   {
-    name: 'Pro', price: '$29', period: '/mo', color: '#C96A3F',
+    name: 'Pro', price: '$29', period: '/mo', color: '#7C89FF',
     features: ['10 experiments', '50,000 impressions/mo', '5 workspaces', 'Email support', 'GA4 + PostHog'],
     cta: 'Start free trial', href: '/thank-you', primary: true,
   },
@@ -346,7 +346,7 @@ export default function PricingPage() {
             display: 'flex', flexDirection: 'column', gap: '24px',
           }}>
             <div>
-              <p style={{ fontSize: '13px', fontWeight: 700, color: tier.primary ? '#C96A3F' : '#9ca3af', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '8px' }}>{tier.name}</p>
+              <p style={{ fontSize: '13px', fontWeight: 700, color: tier.primary ? '#7C89FF' : '#9ca3af', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '8px' }}>{tier.name}</p>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: '4px' }}>
                 <span style={{ fontSize: '40px', fontWeight: 800, color: tier.primary ? '#fff' : '#0F2235' }}>{tier.price}</span>
                 <span style={{ fontSize: '14px', color: tier.primary ? '#9ca3af' : '#6b7280' }}>{tier.period}</span>
@@ -355,14 +355,14 @@ export default function PricingPage() {
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px', flex: 1 }}>
               {tier.features.map((f) => (
                 <li key={f} style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '14px', color: tier.primary ? '#d1d5db' : '#4b5563' }}>
-                  <span style={{ color: '#C96A3F', fontWeight: 700, fontSize: '16px' }}>✓</span>
+                  <span style={{ color: '#7C89FF', fontWeight: 700, fontSize: '16px' }}>✓</span>
                   {f}
                 </li>
               ))}
             </ul>
             <a href={tier.href} style={{
               display: 'block', textAlign: 'center', padding: '12px 20px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none',
-              background: tier.primary ? '#C96A3F' : '#f9fafb',
+              background: tier.primary ? '#7C89FF' : '#f9fafb',
               color: tier.primary ? '#fff' : '#374151',
               border: tier.primary ? 'none' : '1px solid #e5e7eb',
             }}>
@@ -392,7 +392,7 @@ const tiers = [
     cta: 'Get started free', href: '/thank-you', primary: false,
   },
   {
-    name: 'Pro', price: '$29', period: '/mo', color: '#C96A3F',
+    name: 'Pro', price: '$29', period: '/mo', color: '#7C89FF',
     features: ['10 experiments', '50,000 impressions/mo', '5 workspaces', 'Email support', 'GA4 + PostHog'],
     cta: 'Start free trial', href: '/thank-you', primary: true,
   },
@@ -433,7 +433,7 @@ export default function PricingBPage() {
             display: 'flex', flexDirection: 'column', gap: '24px',
           }}>
             <div>
-              <p style={{ fontSize: '13px', fontWeight: 700, color: tier.primary ? '#C96A3F' : '#9ca3af', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '8px' }}>{tier.name}</p>
+              <p style={{ fontSize: '13px', fontWeight: 700, color: tier.primary ? '#7C89FF' : '#9ca3af', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '8px' }}>{tier.name}</p>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: '4px' }}>
                 <span style={{ fontSize: '40px', fontWeight: 800, color: tier.primary ? '#fff' : '#0F2235' }}>{tier.price}</span>
                 <span style={{ fontSize: '14px', color: tier.primary ? '#9ca3af' : '#6b7280' }}>{tier.period}</span>
@@ -442,14 +442,14 @@ export default function PricingBPage() {
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px', flex: 1 }}>
               {tier.features.map((f) => (
                 <li key={f} style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '14px', color: tier.primary ? '#d1d5db' : '#4b5563' }}>
-                  <span style={{ color: '#C96A3F', fontWeight: 700, fontSize: '16px' }}>✓</span>
+                  <span style={{ color: '#7C89FF', fontWeight: 700, fontSize: '16px' }}>✓</span>
                   {f}
                 </li>
               ))}
             </ul>
             <a href={tier.href} style={{
               display: 'block', textAlign: 'center', padding: '12px 20px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none',
-              background: tier.primary ? '#C96A3F' : '#f9fafb',
+              background: tier.primary ? '#7C89FF' : '#f9fafb',
               color: tier.primary ? '#fff' : '#374151',
               border: tier.primary ? 'none' : '1px solid #e5e7eb',
             }}>
@@ -513,7 +513,7 @@ export default function DemoEdgePage() {
     <main style={{ maxWidth: '720px', margin: '0 auto', padding: '80px 40px' }}>
       <VariantBadge label="control — /demo-edge" />
 
-      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
+      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#7C89FF', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
         EDGE EXPERIMENT · TRANSPARENT URL REWRITE
       </div>
 
@@ -527,7 +527,7 @@ export default function DemoEdgePage() {
       </p>
 
       <div style={{ background: '#F5EDE0', border: '1px solid #EAD9C4', borderRadius: '20px', padding: '28px', marginBottom: '32px' }}>
-        <p style={{ fontSize: '11px', fontWeight: 700, color: '#C96A3F', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What happened server-side</p>
+        <p style={{ fontSize: '11px', fontWeight: 700, color: '#7C89FF', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What happened server-side</p>
         {[
           'Request arrived at the Next.js edge middleware',
           'Middleware checked your ky_ cookie — no assignment found',
@@ -536,13 +536,13 @@ export default function DemoEdgePage() {
           'context.next() — this page was served as-is',
         ].map((step, i) => (
           <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: i < 4 ? '10px' : 0 }}>
-            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#FEF0E8', color: '#C96A3F', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
+            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#E4E7FF', color: '#7C89FF', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
             <p style={{ fontSize: '14px', color: '#4b5563', lineHeight: 1.5, margin: 0 }}>{step}</p>
           </div>
         ))}
       </div>
 
-      <a href="/thank-you" style={{ display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
+      <a href="/thank-you" style={{ display: 'inline-block', background: '#7C89FF', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
         Trigger a conversion →
       </a>
       <p style={{ marginTop: '16px', fontSize: '12px', color: '#9ca3af' }}>
@@ -567,7 +567,7 @@ export default function DemoEdgeBPage() {
     <main style={{ maxWidth: '720px', margin: '0 auto', padding: '80px 40px' }}>
       <VariantBadge label="b — /demo-edge" />
 
-      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
+      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#7C89FF', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
         EDGE EXPERIMENT · TRANSPARENT URL REWRITE
       </div>
 
@@ -581,7 +581,7 @@ export default function DemoEdgeBPage() {
       </p>
 
       <div style={{ background: '#0F2235', borderRadius: '20px', padding: '28px', marginBottom: '32px' }}>
-        <p style={{ fontSize: '11px', fontWeight: 700, color: '#C96A3F', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What happened server-side</p>
+        <p style={{ fontSize: '11px', fontWeight: 700, color: '#7C89FF', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What happened server-side</p>
         {[
           'Request arrived at the Next.js edge middleware',
           'Middleware checked your ky_ cookie — no assignment found',
@@ -590,13 +590,13 @@ export default function DemoEdgeBPage() {
           'NextResponse.rewrite("/demo-edge-b") — this page served',
         ].map((step, i) => (
           <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: i < 4 ? '10px' : 0 }}>
-            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#1a3a5c', color: '#C96A3F', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
+            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#1a3a5c', color: '#7C89FF', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
             <p style={{ fontSize: '14px', color: '#d1d5db', lineHeight: 1.5, margin: 0 }}>{step}</p>
           </div>
         ))}
       </div>
 
-      <a href="/thank-you" style={{ display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
+      <a href="/thank-you" style={{ display: 'inline-block', background: '#7C89FF', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
         Trigger a conversion →
       </a>
       <p style={{ marginTop: '16px', fontSize: '12px', color: '#9ca3af' }}>
@@ -652,7 +652,7 @@ export default async function DemoSdkPage({ searchParams }: Props) {
     <main style={{ maxWidth: '720px', margin: '0 auto', padding: '80px 40px', textAlign: 'center' }}>
       <VariantBadge label={isVariantB ? 'b — /demo-sdk' : 'control — /demo-sdk'} />
 
-      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
+      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#7C89FF', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
         SDK EXPERIMENT · BUTTON STYLE
       </div>
 
@@ -673,16 +673,16 @@ export default async function DemoSdkPage({ searchParams }: Props) {
       <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', marginBottom: '48px' }}>
         {isVariantB ? (
           <a href="/thank-you" style={{
-            display: 'inline-block', background: '#C96A3F', color: '#fff',
+            display: 'inline-block', background: '#7C89FF', color: '#fff',
             padding: '14px 36px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none',
           }}>
             Start free today
           </a>
         ) : (
           <a href="/thank-you" style={{
-            display: 'inline-block', background: 'transparent', color: '#C96A3F',
+            display: 'inline-block', background: 'transparent', color: '#7C89FF',
             padding: '14px 36px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none',
-            border: '2px solid #C96A3F',
+            border: '2px solid #7C89FF',
           }}>
             Start free today
           </a>
@@ -695,7 +695,7 @@ export default async function DemoSdkPage({ searchParams }: Props) {
           <a href="/demo-sdk" style={{ fontSize: '13px', color: '#0F2235', background: '#fff', border: '1px solid #e5e7eb', padding: '6px 14px', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }}>
             Control (outlined)
           </a>
-          <a href="/demo-sdk?utm_style=variation-1" style={{ fontSize: '13px', color: '#fff', background: '#C96A3F', padding: '6px 14px', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }}>
+          <a href="/demo-sdk?utm_style=variation-1" style={{ fontSize: '13px', color: '#fff', background: '#7C89FF', padding: '6px 14px', borderRadius: '8px', textDecoration: 'none', fontWeight: 500 }}>
             Variant B (filled) →
           </a>
         </div>
@@ -751,7 +751,7 @@ export default async function DemoCombinedPage({ searchParams }: Props) {
     <main style={{ maxWidth: '720px', margin: '0 auto', padding: '80px 40px' }}>
       <VariantBadge label="control — /demo-combined" />
 
-      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
+      <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#7C89FF', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
         COMBINED EXPERIMENT · EDGE + SDK
       </div>
 
@@ -768,11 +768,11 @@ export default async function DemoCombinedPage({ searchParams }: Props) {
 
       <div style={{ marginBottom: '32px' }}>
         {filledButton ? (
-          <a href="/thank-you" style={{ display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
+          <a href="/thank-you" style={{ display: 'inline-block', background: '#7C89FF', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
             Start free today
           </a>
         ) : (
-          <a href="/thank-you" style={{ display: 'inline-block', background: 'transparent', color: '#C96A3F', padding: '14px 32px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none', border: '2px solid #C96A3F' }}>
+          <a href="/thank-you" style={{ display: 'inline-block', background: 'transparent', color: '#7C89FF', padding: '14px 32px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none', border: '2px solid #7C89FF' }}>
             Start free today
           </a>
         )}
@@ -782,7 +782,7 @@ export default async function DemoCombinedPage({ searchParams }: Props) {
       </div>
 
       <div style={{ background: '#F5EDE0', border: '1px solid #EAD9C4', borderRadius: '16px', padding: '24px' }}>
-        <p style={{ fontSize: '12px', fontWeight: 700, color: '#C96A3F', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '12px' }}>Try combinations</p>
+        <p style={{ fontSize: '12px', fontWeight: 700, color: '#7C89FF', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '12px' }}>Try combinations</p>
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
           <a href="/demo-combined" style={{ fontSize: '12px', color: '#0F2235', background: '#fff', border: '1px solid #EAD9C4', padding: '5px 12px', borderRadius: '8px', textDecoration: 'none' }}>Edge control + SDK control</a>
           <a href="/demo-combined?utm_style=variation-1" style={{ fontSize: '12px', color: '#0F2235', background: '#fff', border: '1px solid #EAD9C4', padding: '5px 12px', borderRadius: '8px', textDecoration: 'none' }}>Edge control + SDK B</a>
@@ -823,7 +823,7 @@ export default async function DemoCombinedBPage({ searchParams }: Props) {
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '56px', alignItems: 'center' }}>
         <div>
-          <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
+          <div style={{ display: 'inline-block', background: '#F5EDE0', color: '#7C89FF', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' }}>
             COMBINED EXPERIMENT · EDGE + SDK
           </div>
 
@@ -838,11 +838,11 @@ export default async function DemoCombinedBPage({ searchParams }: Props) {
 
           <div style={{ marginBottom: '16px' }}>
             {filledButton ? (
-              <a href="/thank-you" style={{ display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', textDecoration: 'none' }}>
+              <a href="/thank-you" style={{ display: 'inline-block', background: '#7C89FF', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', textDecoration: 'none' }}>
                 Start free today
               </a>
             ) : (
-              <a href="/thank-you" style={{ display: 'inline-block', background: 'transparent', color: '#C96A3F', padding: '12px 28px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', textDecoration: 'none', border: '2px solid #C96A3F' }}>
+              <a href="/thank-you" style={{ display: 'inline-block', background: 'transparent', color: '#7C89FF', padding: '12px 28px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', textDecoration: 'none', border: '2px solid #7C89FF' }}>
                 Start free today
               </a>
             )}
@@ -867,7 +867,7 @@ export default async function DemoCombinedBPage({ searchParams }: Props) {
             <p style={{ fontSize: '12px', fontWeight: 700, color: '#9ca3af', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '8px' }}>Try combinations</p>
             <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
               <a href="/demo-combined" style={{ fontSize: '12px', color: '#0F2235', background: '#fff', border: '1px solid #e5e7eb', padding: '5px 12px', borderRadius: '8px', textDecoration: 'none' }}>Control layout</a>
-              <a href="/demo-combined-b?utm_style=variation-1" style={{ fontSize: '12px', color: '#fff', background: '#C96A3F', padding: '5px 12px', borderRadius: '8px', textDecoration: 'none' }}>B layout + filled btn</a>
+              <a href="/demo-combined-b?utm_style=variation-1" style={{ fontSize: '12px', color: '#fff', background: '#7C89FF', padding: '5px 12px', borderRadius: '8px', textDecoration: 'none' }}>B layout + filled btn</a>
             </div>
           </div>
         </div>
@@ -910,7 +910,7 @@ export const dynamic = 'force-dynamic'
 export default function ThankYouPage() {
   return (
     <main style={{ maxWidth: '560px', margin: '0 auto', padding: '100px 40px', textAlign: 'center' }}>
-      <div style={{ width: '56px', height: '56px', borderRadius: '16px', background: '#C96A3F', color: '#fff', fontSize: '24px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 24px' }}>✓</div>
+      <div style={{ width: '56px', height: '56px', borderRadius: '16px', background: '#7C89FF', color: '#fff', fontSize: '24px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 24px' }}>✓</div>
 
       <h1 style={{ fontSize: '28px', fontWeight: 800, letterSpacing: '-1px', color: '#0F2235', marginBottom: '12px' }}>Conversion recorded.</h1>
       <p style={{ fontSize: '16px', color: '#6b7280', lineHeight: 1.6, marginBottom: '40px' }}>
@@ -919,20 +919,20 @@ export default function ThankYouPage() {
       </p>
 
       <div style={{ background: '#F5EDE0', border: '1px solid #EAD9C4', borderRadius: '20px', padding: '28px', textAlign: 'left', marginBottom: '32px' }}>
-        <p style={{ fontSize: '11px', fontWeight: 700, color: '#C96A3F', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What just happened</p>
+        <p style={{ fontSize: '11px', fontWeight: 700, color: '#7C89FF', textTransform: 'uppercase', letterSpacing: '.5px', marginBottom: '16px' }}>What just happened</p>
         {[
           'You were assigned a variant when you first visited an experiment URL.',
           'That assignment was stored in a ky_ cookie (edge) or URL param (SDK) for consistency.',
           'Clicking a CTA landed you here — Koryla matched the conversion to your variant.',
         ].map((text, i) => (
           <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: i < 2 ? '12px' : 0 }}>
-            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#FEF0E8', color: '#C96A3F', fontSize: '12px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
+            <span style={{ width: '22px', height: '22px', borderRadius: '50%', background: '#E4E7FF', color: '#7C89FF', fontSize: '12px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>{i + 1}</span>
             <p style={{ fontSize: '14px', color: '#4b5563', lineHeight: 1.5, margin: 0 }}>{text}</p>
           </div>
         ))}
       </div>
 
-      <a href="/" style={{ display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 600, fontSize: '15px', textDecoration: 'none' }}>
+      <a href="/" style={{ display: 'inline-block', background: '#7C89FF', color: '#fff', padding: '14px 32px', borderRadius: '12px', fontWeight: 600, fontSize: '15px', textDecoration: 'none' }}>
         ← Back to all demos
       </a>
 
@@ -957,8 +957,8 @@ const demos = [
     title: 'Hero Layout Test',
     description: 'Two completely different page layouts behind the same URL. Middleware rewrites /hero → /hero-b transparently. No JavaScript on the page.',
     what: ['Control: Single-column — "Ship faster with data"', 'Variant B: Two-column with feature cards — "Build what users actually want"'],
-    color: '#C96A3F',
-    bg: '#FEF0E8',
+    color: '#7C89FF',
+    bg: '#E4E7FF',
   },
   {
     href: '/pricing',
@@ -986,9 +986,9 @@ const demos = [
     type: 'SDK · UTM',
     title: 'SDK Button Style Test',
     description: 'No middleware — just searchParams. The server reads the UTM parameter and renders a different button style. Same URL, no cookies.',
-    what: ['Control: Outlined button (border only)', 'Variant B: Filled terracotta button — add ?utm_style=variation-1'],
-    color: '#C96A3F',
-    bg: '#FEF0E8',
+    what: ['Control: Outlined button (border only)', 'Variant B: Filled periwinkle button — add ?utm_style=variation-1'],
+    color: '#7C89FF',
+    bg: '#E4E7FF',
   },
   {
     href: '/demo-combined',
@@ -1006,7 +1006,7 @@ export default function Home() {
   return (
     <main style={{ maxWidth: '860px', margin: '0 auto', padding: '80px 40px' }}>
       <div style={{ marginBottom: '48px' }}>
-        <div style={{ display: 'inline-block', background: '#FEF0E8', color: '#C96A3F', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.3px' }}>
+        <div style={{ display: 'inline-block', background: '#E4E7FF', color: '#7C89FF', fontSize: '13px', fontWeight: 600, padding: '6px 14px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.3px' }}>
           LIVE DEMO · NEXT.JS MIDDLEWARE
         </div>
         <h1 style={{ fontSize: 'clamp(32px,5vw,52px)', fontWeight: 800, lineHeight: 1.1, letterSpacing: '-1.5px', marginBottom: '16px', color: '#0F2235' }}>

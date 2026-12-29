@@ -13,8 +13,8 @@
 ## Visual Style
 
 Same design system as the Astro demo:
-- Primary: terracotta `#C96A3F` / navy `#0F2235`
-- `VariantBadge` component — top-left label showing `variant-{name} — /{url}` in terracotta
+- Primary: periwinkle `#7C89FF` / navy `#0F2235`
+- `VariantBadge` component — top-left label showing `variant-{name} — /{url}` in periwinkle
 - Clean white backgrounds, Inter font, consistent nav
 - Each demo page is clearly labeled with its experiment type (Edge / SDK / Combined)
 
@@ -46,8 +46,8 @@ Same design system as the Astro demo:
 
 **Demo SDK:**
 - Astro tests CTA text — Next.js tests button style
-- Control: outlined button `border border-[#C96A3F] text-[#C96A3F]`
-- Variant B: filled button `bg-[#C96A3F] text-white`
+- Control: outlined button `border border-[#7C89FF] text-[#7C89FF]`
+- Variant B: filled button `bg-[#7C89FF] text-white`
 - Assignment via `?utm_style=variation-1`
 
 **Demo Combined:**
